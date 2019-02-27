@@ -1,0 +1,665 @@
+Phoniex Command Weapon and Sidearm Catalog
+
+
+
+--------------------------------------
+
+Weapon -
+
+    -Assualt Rifles
+
+        -M16
+            -5.56x45mm
+            "   "
+        -AK 47
+            -7.62x39mm
+            "   "
+        -SKS
+            -7.62x39mm
+            "   "
+        -Mini 14
+            -5.56x45mm
+            "   "
+        -HK 93
+            -5.56x45mm
+            "   "
+        -Galil
+            -5.56x45mm
+            "   "
+        -CAR 15
+            -5.56x45mm
+            "   "
+        -AUG
+            -5.56x45mm
+            "   "
+        -FNC
+            -5.56x45mm
+            "   "
+        -AK 74
+            -5.45x39mm
+            "   "
+        -AKS 74U
+            -5.45x39mm
+            "   "
+        -AKS
+            -7.62x39mm
+            "   "
+        -VZ58
+            -7.62x39mm
+            "   "
+        -T91
+            -5.56x45mm
+            "   "
+        -SG 540
+            -5.56x45mm
+            -5.6x45mm GP90
+            "   "
+        -AR 70
+            -5.56x45mm
+            "   "
+        -AR 180
+            -5.56x45mm
+            "   "
+        -M17S
+            -5.56x45mm
+            "   "
+        
+
+
+    -Battle Rifles
+
+        -FAL
+            -7.62x51mm
+            "   "
+        -G3
+            -7.62x51mm
+            "   "
+        -M14
+            -7.62x51mm
+            "   "
+        -AR 10
+            -7.62x51mm
+            "   "
+        -LAR
+            -7.62x51mm
+            "   "
+        -BM 59
+            -7.62x51mm
+            "   "
+        -Galil SAR
+            -7.62x51mm
+            "   "
+        -SG 542
+            -7.62x51mm
+            "   "
+        -FN 49
+            -7.62x51mm
+            -.30 06
+            -7x57mm
+            -8x57mm
+            -7.65x53mmR
+            "   "
+        -MAS 49
+            -7.5x54mm
+            -7.62x51mm
+            "   "
+        -PSL
+            -7.62x54mmR
+            -7.62x51mm
+            "   "
+        -SG 510
+            -7.5x55mm
+            -7.62x51mm
+            "   "
+        -AG42
+            -6.5x55mm
+            -8x57mm
+            "   "
+        -M1 Garand
+            -.30 06
+            "   "
+        -SVT 40
+            -7.62x54mmR
+            "   "
+        -Mauser 98K
+            -8x57mm
+            -7x57mm
+            -.30 06
+            -7.62x51mm
+            "   "
+        -M47
+            -.30 06
+            -7.62x51mm
+            -7x57mm
+            "   "
+        -M44
+            -7.62x54mmR
+            "   "
+        -Lee Enfield No. 4
+            -.303
+            -7.62x51mm
+            "   "
+        -MAS 36
+            -7.5x54mm
+            "   "
+        -K31
+            -7.5x55mm
+            "   "
+        -Type 38 Arisaka
+            -6.5x50mmSR
+            "   "
+        -Type 99 Arisaka
+            -7.7x58mm
+            "   "
+        -M1903A3
+            -.30 06
+            "   "
+        -M1917
+            -.30 06
+            "   "
+
+
+
+    -Submachine Guns
+
+        -Uzi
+            -9x19mm
+            -.45 ACP
+            "   "
+        -MP5
+            -9x19mm
+            "   "
+        -Sterling
+            -9x19mm
+            "   "
+        -MAT 49
+            -9x19mm
+            "   "
+        -M45
+            -9x19mm
+            "   "
+        -Vigneron
+            -9x19mm
+            "   "
+        -KP 44 Suomi
+            -9x19mm
+            "   "
+        -FBP
+            -9x19mm
+            "   "
+        -Ber. 12
+            -9x19mm
+            "   "
+        -Jatimatic
+            -9x19mm
+            "   "
+        -MPL
+            -9x19mm
+            "   "
+        -American 180
+            -.22 lr
+            -.22 Mag
+            "   "
+        -Z70
+            -9x19mm
+            -9x23mm
+            "   "
+        -Z84
+            -9x19mm
+            -9x23mm
+            "   "
+        -Mac 10
+            -.45 ACP
+            -9x19mm
+            "   "
+        -Mac 11
+            -.380 ACP
+            "   "
+        -VZ61 Skorpion
+            -.32 ACP
+            "   "
+        -VZ83 Skorpion
+            -9x18mm
+            -.380 ACP
+            "   "
+        -M960
+            -9x19mm
+            "   "
+        -Type 45
+            -7.62x25mm
+            -9x18mm
+            "   "
+        -M3 Grease Gun
+            -.45 ACP
+            -9x19mm
+            "   "
+        -PPS 43
+            -7.62x25mm
+            -9x19mm
+            "   "
+        -MP40
+            -9x19mm
+            "   "
+        -STEN
+            -9x19mm
+            "   "
+        -PPSh 41
+            -7.62x25mm
+            -9x19mm
+            "   "
+        -KP 31 Suomi
+            -9x19mm
+            "   "
+        -Thomson M1928
+            -.45 ACP
+            "   "
+        -Thomson M1
+            -.45 ACP
+            "   "
+        -MP28
+            -9x19mm
+            -9x23mm
+            -.45 ACP
+            "   "
+        -M1 Carbine
+            -.30 Carbine
+            "   "
+        -M2 Carbine
+            -.30 Carbine
+            "   "
+    
+
+    Light Machine Guns
+
+        -M60
+            -7.62x51mm
+            "   "
+        -PKM
+            -7.62x54mmR
+            "   "
+        -MAG 
+            -7.62x51mm
+            "   "
+        -Minimi
+            -5.56x45mm
+            "   "
+            "   "
+        -KAC LAMG
+            -5.56x45mm
+            -7.62x51mm
+            "   "
+        -MAS AA
+            -7.62x51mm
+            -7.5x54mm
+            "   "
+        -VZ52
+            -7.62x54mmR
+            "   "
+        -RPD
+            -7.62x39mm
+            "   "
+        -MG3
+            -7.62x51mm
+            -8x57mm
+            "   "
+        -Stoner 63
+            -5.56x45mm
+            "   "
+        -HK 21
+            -7.62x51mm
+            "   "
+        -HK 23
+            -7.62x51mm
+            "   "
+        -RPK
+            -7.62x39mm
+            "   "
+        -RPK 74
+            -5.45x39mm
+            "   "
+        -BREN
+            -.303
+            -7.62x51mm
+            -7.62x39mm
+            -7.62x54mmR
+            "   "
+        -ZB26
+            -8x57mm
+            -7x57mm
+            -.30 06
+            -7.62x51mm
+            -7.62x54mmR
+            -7.65x53mmR
+            "   "
+        -FM 24 Châtellerault
+            -7.5x54mm
+            -7.62x51mm
+            "   "
+        -BAR
+            -.30 06
+            -6.5x55mm
+
+        -Mendoza M2
+            -7x57mm
+            -.30 06
+            -7.62x51mm
+
+
+
+    -Shotguns
+
+        -Win. 1897
+            -12 Gauge
+            "   "
+        -Win. 1200
+            -12 Gauge
+            "   "
+        -Rem. 10
+            -12 Gauge
+            "   "
+        -Rem. 870
+            -12 Gauge
+            "   "
+        -Moss. 500
+            -12 Gauge
+            "   "
+        -Ber. 1200 FP
+            -12 Gauge
+            "   "
+        -Ith. 37
+            -12 Gauge
+            "   "
+        -SPAS 12
+            -12 Gauge
+            "   "
+        -Rem. 1100
+            -12 Gauge
+            "   "
+        -Auto 5
+            -12 Gauge
+            "   "
+
+
+
+    -Sniper Rifles
+
+        -Win. 70
+            -7.62x51mm
+            -.300 Win. Mag
+            -.30 06
+            -.243
+            -.22 250
+            -5.56x45mm
+            -6mm Rem.
+            -7mm Rem. Mag
+            -7mm08
+            -6.5x55mm
+            -7x57mm
+            "   "
+        -Rem. 700
+            -7.62x51mm
+            -.30 06
+            -.300 Win. Mag
+            -5.56x45mm
+            -6mm Rem.
+            -7mm Rem. Mag
+            -7mm08
+            -.243
+            -.22 250
+            "   "
+        -Hunqv. 1600
+            -6.5x55mm
+            -7.62x51mm
+            -.30 06
+            -8x57mm
+            -7x57mm
+            -9.3x62mm
+            -.416 Rigby
+            -7.5x55mm
+            "   "
+        -FRF2
+            -7.62x51mm
+            -7.5x54mm
+            "   "
+        -M85
+            -7.62x51mm
+            "   "
+        -TRG 21
+            -7.62x51mm
+            "   "
+        -SSG 69
+            -7.62x51mm
+            -.243
+            -.22 250
+            "   "
+        -AI PM
+            -7.62x51mm
+            -.300 Win. Mag
+            "   "
+        -TRG 41
+            -.338 Lap. Mag
+            -.300 Win. Mag
+            "   "
+        -SVD
+            -7.62x54mmR
+            -7.62x51mm
+            "   "
+        -M21
+            -7.62x51mm
+            "   "
+        -M25
+            -7.62x51mm
+            "   "
+        -M82
+            -.50 BMG
+            "   "
+        -PSG1
+            -7.62x51mm
+            "   "
+        -Walth. 2000
+            -.300 Win. Mag
+            -7.5x55mm
+            -7.62x51mm
+            "   "
+
+
+
+
+
+
+
+
+
+
+--------------------------------------------------------------------
+
+
+-Sidearm
+
+    -Sidearms
+
+        -1911
+            -.45 ACP
+            -9x19mm
+            -.22 lr
+            -.22 Mag
+            "   "
+        -Hi Power
+            -9x19mm
+            "   "
+        -P38
+            -9x19mm
+            "   "
+        -Radom
+            -9x19mm
+            "   "
+        -TT33
+            -7.62x25mm
+            "   "
+        -P08
+            9x19mm
+            "   "
+        -PM Makarov
+            -9x18mm
+            -.380 ACP
+            "   "
+        -PPK 
+            -.32 ACP
+            -.380 ACP
+            "   "
+        -CZ82
+            -9x18mm
+            -.380 ACP
+            "   "
+        -P64
+            -9x18mm
+            -.380 ACP
+            "   "
+        -P230
+            -.32 ACP
+            -.380 ACP
+            "   "
+        -MKII
+            -.22 lr
+            -.22 Mag
+            "   "
+        -APS
+            -9x18mm
+            -.380 ACP
+            "   "
+        -CZ75
+            -9x19mm
+            -10x25mm
+            "   "
+        -SW 59
+            -9x19mm
+            "   "
+        -BDA
+            -9x19mm
+            "   "
+        -P210
+            -9x19mm
+            "   "
+        -P220
+            -.45 ACP
+            -10x25mm
+            "   "
+        -P226
+            -9x19mm
+            "   "
+        -P229
+            -9x19mm
+            "   "
+        -GB
+            -9x19mm
+            "   "
+        -P85
+            -9x19mm
+            "   "
+        -Ber. 51
+            -9x19mm
+            "   "
+        -Ber. 92
+            -9x19mm
+            "   "
+        -Glock 17
+            -9x19mm
+            "   "
+        -Glock 19
+            -9x19mm
+            "   "
+        -P7
+            -9x19mm
+            -.45 ACP
+            "   "
+        -P9
+            -9x19mm
+            -.45 ACP
+            "   "
+        -P5
+            -9x19mm
+            "   "
+        -SW 10
+            -.38 Spc
+            "   "
+        -Webley MKIV
+            -.38 SW
+            "   "
+        -SW 1917
+            -.45 ACP
+            "   "
+        -Webley MKII
+            -.455 Webley
+            -.45 ACP
+            "   "
+        -Detective Spc
+            -.38 Spc
+            "   "
+        -SW 3
+            -.44 Spc
+            -.44 SW
+            -.44 Rus
+            -.44 Sco
+            "   "
+        -SAA
+            -.45 LC
+            -.44 SW
+            -.357 Mag
+            -.38 Spc
+            "   "
+        -Trooper MKIII
+            -.357 Mag
+            -.38 Spc
+            "   "
+        -SW 27
+            -.357 Mag
+            -.38 Spc
+            "   "
+        -Redhawk
+            -.357 Mag
+            -.38 Spc
+            -.44 Mag
+            -.44 Spc
+            "   "
+        -Cobra
+            -.357 Mag
+            -.38 Spc
+            "   "
+        -SW 29
+            -.44 Mag
+            -.44 Spc
+            "   "
+        -Python
+            -.357 Mag
+            -.38 Spc
+            "   "
+        -MR 37
+            -.357 Mag
+            -.38 Spc
+            "   "
+        -Korth Kombat
+            -.357 Mag
+            -.38 Spc
+            "   "
+        
+        
+        
+
+
+
+        
+
+        
+        
+
+
+        
+        
+
+
+      
+        
+
+
+
+
