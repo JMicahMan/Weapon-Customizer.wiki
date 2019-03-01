@@ -4,15 +4,15 @@ Phoniex Command Weapon and Sidearm Catalog
 
 Weapon
 
-    -Assualt Rifles
+-Assualt Rifles
 
-        M16
-            -5.56x45mm
-            "   "
-        AK-47
-            -7.62x39mm
-            "   "
-        SKS
+M16
+-5.56x45mm
+"   "
+AK-47
+-7.62x39mm
+"   "
+SKS
             -7.62x39mm
             "   "
         Mini-14
