@@ -4,12 +4,6 @@ Phoniex Command Weapon and Sidearm Catalog
 
 --------------------------------------
 
-Phoniex Command Weapon and Sidearm Catalog
-
-
-
---------------------------------------
-
 Weapon -
 
     -Assualt Rifles
@@ -513,7 +507,8 @@ Weapon -
             -7.62x25mm
             "   "
         -P08
-            9x19mm
+            -9x19mm
+            -.45 ACP
             "   "
         -PM Makarov
             -9x18mm
@@ -674,14 +669,6 @@ Weapon -
 
         
         
-
-
-      
-        
-
-
-
-
 
 
       
