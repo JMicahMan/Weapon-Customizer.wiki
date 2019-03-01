@@ -1,9 +1,6 @@
 Phoniex Command Weapon and Sidearm Catalog
 
 
-
---------------------------------------
-
 Weapon -
 
     -Assualt Rifles
@@ -471,17 +468,6 @@ Weapon -
             -7.5x55mm
             -7.62x51mm
             "   "
-
-
-
-
-
-
-
-
-
-
---------------------------------------------------------------------
 
 
 -Sidearm
