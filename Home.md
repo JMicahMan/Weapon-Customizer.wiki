@@ -4,7 +4,7 @@ Phoniex Command Weapon and Sidearm Catalog
 
 Weapon -
 
-    -Assualt Rifles ?
+    -Assualt Rifles
 
         M16
             -5.56x45mm
@@ -692,4 +692,4 @@ Weapon -
         Korth Kombat
             -.357 Mag
             -.38 Spc
-            "   " ?
+            "   " 
