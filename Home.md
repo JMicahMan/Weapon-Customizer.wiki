@@ -568,6 +568,9 @@ Weapon -
             -.22 lr
             -.22 Mag
             "   "
+        KG-9
+            -9x19mm
+            "   "
         APS
             -9x18mm
             -.380 ACP
@@ -596,9 +599,6 @@ Weapon -
             -9x19mm
             "   "
         GB
-            -9x19mm
-            "   "
-        KG-9
             -9x19mm
             "   "
         P85
