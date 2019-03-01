@@ -60,7 +60,12 @@ Weapon -
         -M17S
             -5.56x45mm
             "   "
-        
+        -K1
+            -5.56x45mm
+            "   "
+        -K2
+            -5.56x45mm
+            "   "
 
 
     -Battle Rifles
