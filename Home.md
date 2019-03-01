@@ -73,7 +73,7 @@ Weapon -
         -LAR
             -7.62x39mm
             "   "
-        -HK 32
+        -HK 92
             -7.62x39mm
             "   "
 
