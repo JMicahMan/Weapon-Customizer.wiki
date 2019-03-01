@@ -209,6 +209,22 @@ Model L
 
 
 
+AMD-65
+
+-7.62x39mm
+
+"   "
+
+
+
+MAS-223
+
+-5.56x45mm
+
+"   "
+
+
+
 -Battle Rifles
 
 
@@ -626,7 +642,7 @@ VZ-61 Skorpion
 
 
 
- VZ-83 Skorpion
+ VZ-65 Skorpion
  
 -9x18mm
 
@@ -649,6 +665,18 @@ C2
 -9x23mm
 
 "   "
+
+
+
+
+PM-63
+
+-9x18mm
+
+-.380 ACP
+
+"   "
+
 
 
 
@@ -1407,6 +1435,19 @@ MKII
 -.22 lr
 
 -.22 Mag
+
+"   "
+
+
+
+
+PA-63
+
+-9x18mm
+
+-.380 ACP
+
+-.32 ACP
 
 "   "
 
