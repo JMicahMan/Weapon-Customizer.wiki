@@ -1,9 +1,9 @@
-?
+
 Phoniex Command Weapon and Sidearm Catalog
 
 
 Weapon -
-
+?
     -Assualt Rifles
 
         M16
@@ -692,5 +692,4 @@ Weapon -
         Korth Kombat
             -.357 Mag
             -.38 Spc
-            "   "
-?
+            "   " ?
