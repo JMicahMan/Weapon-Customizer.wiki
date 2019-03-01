@@ -4,6 +4,12 @@ Phoniex Command Weapon and Sidearm Catalog
 
 --------------------------------------
 
+Phoniex Command Weapon and Sidearm Catalog
+
+
+
+--------------------------------------
+
 Weapon -
 
     -Assualt Rifles
@@ -121,6 +127,9 @@ Weapon -
         -SVT 40
             -7.62x54mmR
             "   "
+        -G43
+            -8x57mm
+            "   "
         -Mauser 98K
             -8x57mm
             -7x57mm
@@ -156,6 +165,9 @@ Weapon -
             "   "
         -M1917
             -.30 06
+            "   "
+        -M1894
+            -6.5x55
             "   "
 
 
@@ -339,7 +351,7 @@ Weapon -
             -.30 06
             -6.5x55mm
 
-        -Mendoza M2
+        -Mendoza RM2
             -7x57mm
             -.30 06
             -7.62x51mm
@@ -383,6 +395,10 @@ Weapon -
 
     -Sniper Rifles
 
+        -L42A1
+            -7.62x51mm
+            -.303
+            "   "
         -Win. 70
             -7.62x51mm
             -.300 Win. Mag
@@ -440,11 +456,11 @@ Weapon -
             -.338 Lap. Mag
             -.300 Win. Mag
             "   "
+        -M21
+            -7.62x51mm
+            "   "    
         -SVD
             -7.62x54mmR
-            -7.62x51mm
-            "   "
-        -M21
             -7.62x51mm
             "   "
         -M25
@@ -579,6 +595,9 @@ Weapon -
         -P5
             -9x19mm
             "   "
+        -Obergon
+            -.45 ACP
+            "   "
         -SW 10
             -.38 Spc
             "   "
@@ -655,6 +674,14 @@ Weapon -
 
         
         
+
+
+      
+        
+
+
+
+
 
 
       
