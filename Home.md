@@ -41,7 +41,7 @@ Weapon -
         -AKS
             -7.62x39mm
             "   "
-        -VZ 58
+        -VZ58
             -7.62x39mm
             "   "
         -T91
@@ -218,10 +218,10 @@ Weapon -
         -Mac 11
             -.380 ACP
             "   "
-        -VZ61 Skorpion
+        -VZ 61 Skorpion
             -.32 ACP
             "   "
-        -VZ83 Skorpion
+        -VZ 83 Skorpion
             -9x18mm
             -.380 ACP
             "   "
