@@ -70,7 +70,10 @@ Weapon -
             -5.56x45mm
             -7.62x39mm
             "   "
-         -LAR
+        -LAR
+            -7.62x39mm
+            "   "
+        -HK 32
             -7.62x39mm
             "   "
 
@@ -278,6 +281,15 @@ Weapon -
             -9x19mm
             -9x23mm
             -.45 ACP
+            "   "
+        -Owen
+            -9x19mm
+            "   "
+        -ZK33
+            -9x19mm
+            "   "
+        -Ber. 1938
+            -9x19mm
             "   "
         -M1 Carbine
             -.30 Carbine
