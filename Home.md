@@ -2,7 +2,7 @@
 Phoniex Command Weapon and Sidearm Catalog
 
 
-Weapon -
+Weapon
 
     -Assualt Rifles
 
