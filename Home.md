@@ -224,6 +224,42 @@ MAS-223
 "   "
 
 
+Rasheed
+
+-7.6x39mm
+
+"   "
+
+
+CZ-52
+
+-7.62x39mm
+
+"   "
+
+
+CAL
+
+-5.56x45mm
+
+"   "
+
+
+STG-44
+
+-8x33mm
+
+"   "
+
+
+
+STG-45
+
+-8x33mm
+
+"   "
+
+
 
 -Battle Rifles
 
