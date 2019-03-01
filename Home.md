@@ -41,7 +41,7 @@ Weapon -
         -AKS
             -7.62x39mm
             "   "
-        -VZ58
+        -VZ 58
             -7.62x39mm
             "   "
         -T91
