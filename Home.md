@@ -508,7 +508,6 @@ Weapon -
             "   "
         -P08
             -9x19mm
-            -.45 ACP
             "   "
         -PM Makarov
             -9x18mm
@@ -654,6 +653,7 @@ Weapon -
         -Korth Kombat
             -.357 Mag
             -.38 Spc
+            -9x19mm
             "   "
         
         
