@@ -66,6 +66,16 @@ Weapon -
         -K2
             -5.56x45mm
             "   "
+        -M76
+            -5.56x45mm
+            -7.62x39mm
+            "   "
+         -LAR
+            -7.62x39mm
+            "   "
+
+
+
 
 
     -Battle Rifles
