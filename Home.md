@@ -3,7 +3,7 @@ Phoniex Command Weapon and Sidearm Catalog
 
 
 Weapon -
-    ?
+
     -Assualt Rifles
 
         M16
