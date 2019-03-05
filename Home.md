@@ -926,7 +926,7 @@ M2 Carbine
 
     
 
-Light Machine Guns
+Light Machine Guns/ GPMGs
 
 
 
@@ -979,6 +979,15 @@ MAS AA
 -7.5x54mm
 
 "   "
+
+
+Saetter
+
+-7.62x51mm
+
+-.30-06
+
+"    "
 
 
 
