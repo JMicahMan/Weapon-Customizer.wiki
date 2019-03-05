@@ -245,6 +245,18 @@ CAL
 "   "
 
 
+
+
+Fran. 641
+
+-5.56x45mm
+
+"   "
+
+
+
+
+
 STG-44
 
 -8x33mm
@@ -328,6 +340,16 @@ SG-542
 -7.62x51mm
 
 "   "
+
+
+
+
+LF-59
+
+-7.62x51mm
+
+"   "
+
 
 
 
@@ -701,6 +723,17 @@ Tec-9
 -9x19mm
 
 "   "
+
+
+
+
+LF-57
+
+-9x19mm
+
+"   "
+
+
 
 
 
@@ -1531,6 +1564,79 @@ KG-9
 
 
 
+Ber. 418
+
+-.25 ACP
+
+"   "
+
+
+
+Ber. Cheetah
+
+-.380 ACP
+
+-.32 ACP
+
+-.22 lr
+
+
+
+Ber. 21A
+
+-.22 lr
+
+-.25 ACP
+
+"    "
+
+
+
+Ber. Jetfire
+
+-.25 ACP
+
+"    "
+
+
+
+1903
+
+-.32 ACP
+
+-.380
+
+"    "
+
+
+1910
+
+-.380 ACP
+
+-.32 ACP
+
+"    "
+
+
+
+
+Baby Browning
+
+-.25 ACP
+
+"    "
+
+
+
+LWS32
+
+-.32 ACP
+
+"    "
+
+
+
+
 APS
 
 -9x18mm
@@ -1685,11 +1791,31 @@ Obergon
 
 
 
+B76
+
+-.9x19mm
+
+"   "
+
+
+
+
+
 SW 10
 
 -.38 Spc
 
 "   "
+
+
+
+PPS
+
+-.38 Spc
+
+"    "
+
+
 
 
 
@@ -1716,6 +1842,14 @@ Webley MKII
 -.45 ACP
 
 "   "
+
+
+SW 36
+
+-.38 Spc
+
+"    "
+
 
 
 
@@ -1755,6 +1889,25 @@ SAA
 
 
 
+
+SW Airweight
+
+-.38 Spc
+
+"    "
+
+
+
+
+SW Bodyguard
+
+-.38 Spc
+
+"    "
+
+
+
+
 Trooper MKIII
 
 -.357 Mag
@@ -1789,11 +1942,19 @@ Redhawk
 
 
 
-Cobra
-
--.357 Mag
+SW 12
 
 -.38 Spc
+
+"    "
+
+
+
+Cobra
+
+-.38 Spc
+
+-.22 lr
 
 "   "
 
