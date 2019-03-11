@@ -608,6 +608,15 @@ Sterling
 
 
 
+BXP
+
+-9x19mm
+
+"   "
+
+
+
+
 MAT-49
 
 -9x19mm
@@ -1513,6 +1522,15 @@ PM Makarov
 
 
 PPK 
+
+-.32 ACP
+
+-.380 ACP
+
+"   "
+
+
+Mauser HSc
 
 -.32 ACP
 
