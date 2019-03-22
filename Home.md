@@ -34,194 +34,194 @@ Instruction
 
 System Architecture 
 
-+ AssualtRifles
+|+ AssualtRifles
 
- + SetValueForRifle
+ |+ SetValueForRifle
  
- + AssualtRifles
+ |+ AssualtRifles
  
- + button1_Click
-
-
-+ BattleRifles
-
- + SetValueForRifle
- 
- + BattleRifle
- 
- + button1_Click
-
-+ SMGs : Form
-
- + SetValueForRifle
- 
- + SMGs
- 
- + button1_Click
+ |+ button1_Click
 
 
-+ LMGs
+|+ BattleRifles
 
- + SetValueForRifle
+ |+ SetValueForRifle
  
- + LMGs
+ |+ BattleRifle
  
- + button1_Click
+ |+ button1_Click
 
+|+ SMGs : Form
 
-+ Shotguns
-
- + SetValueForRifle
+ |+ SetValueForRifle
  
- + Shotguns
+ |+ SMGs
  
- + button1_Click
-
-
-+ SniperRifles
-
- + SetValueForRifle
- 
- + SniperRifles
- 
- + button1_Click
+ |+ button1_Click
 
 
-+ Automatics
+|+ LMGs
 
- + SetValueForRifle
+ |+ SetValueForRifle
  
- + Automatics
+ |+ LMGs
  
- + button1_Click
-
-
-
-+ Revolvers
-
- + SetValueForRifle
- 
- + Revolver
- 
- + button1_Click
+ |+ button1_Click
 
 
-+ BaseWeapon
+|+ Shotguns
 
- + BaseWeapon
+ |+ SetValueForRifle
  
- + weaponChoice_Click
+ |+ Shotguns
  
- + Load_Click
+ |+ button1_Click
+
+
+|+ SniperRifles
+
+ |+ SetValueForRifle
  
- + comboBox1_SelectedIndexChanged
+ |+ SniperRifles
  
- + assualtRiflesToolStripMenuItem_Click
+ |+ button1_Click
+
+
+|+ Automatics
+
+ |+ SetValueForRifle
  
- + battleRiflesToolStripMenuItem_Click
+ |+ Automatics
  
- + sMGsToolStripMenuItem_Click
- 
- + lMGsGPMGsToolStripMenuItem_Click
- 
- + shotgunsToolStripMenuItem_Click
- 
- + sniperRiflesToolStripMenuItem_Click
+ |+ button1_Click
 
 
 
-+ Form2
+|+ Revolvers
 
- + SetValueForRifle
+ |+ SetValueForRifle
  
- + SetValueForRifle2
+ |+ Revolver
  
- + SetValueForRifle3
- 
- + SetValueForRifle4
- 
- + SetValueForRifle5
- 
- + Form2
- 
- + Continue_Click
-
-+ Form3
-
- + Form3
- 
- + button1_Click
- 
- + automaticToolStripMenuItem_Click
- 
- + revolversToolStripMenuItem_Click
+ |+ button1_Click
 
 
+|+ BaseWeapon
 
-+ Form4
-
- + SetValueForRifle
+ |+ BaseWeapon
  
- + SetValueForRifle2
+ |+ weaponChoice_Click
  
- + SetValueForRifle3
+ |+ Load_Click
  
- + SetValueForRifle4
+ |+ comboBox1_SelectedIndexChanged
  
- + Form4
+ |+ assualtRiflesToolStripMenuItem_Click
  
- + Continue_Click
-
-
-+ Form5
-
- + Form5
+ |+ battleRiflesToolStripMenuItem_Click
  
- + Finish_Click
+ |+ sMGsToolStripMenuItem_Click
  
- + Save_Click
+ |+ lMGsGPMGsToolStripMenuItem_Click
  
- + UserData
+ |+ shotgunsToolStripMenuItem_Click
+ 
+ |+ sniperRiflesToolStripMenuItem_Click
 
 
 
-+ sideArmAttachments
+|+ Form2
 
- + SetValueForRifle
+ |+ SetValueForRifle
  
- + SetValueForRifle2
+ |+ SetValueForRifle2
  
- + sideArmAttachments
+ |+ SetValueForRifle3
  
- + button1_Click
+ |+ SetValueForRifle4
+ 
+ |+ SetValueForRifle5
+ 
+ |+ Form2
+ 
+ |+ Continue_Click
+
+|+ Form3
+
+ |+ Form3
+ 
+ |+ button1_Click
+ 
+ |+ automaticToolStripMenuItem_Click
+ 
+ |+ revolversToolStripMenuItem_Click
 
 
 
-+ sideArmMods
+|+ Form4
 
- + SetValueForRifle
+ |+ SetValueForRifle
  
- + SetValueForRifle2
+ |+ SetValueForRifle2
  
- + SetValueForRifle3
+ |+ SetValueForRifle3
  
- + SetValueForRifle4
+ |+ SetValueForRifle4
  
- + sideArmMods
+ |+ Form4
  
- + button1_Click
+ |+ Continue_Click
+
+
+|+ Form5
+
+ |+ Form5
+ 
+ |+ Finish_Click
+ 
+ |+ Save_Click
+ 
+ |+ UserData
 
 
 
-+ Sidearms
+|+ sideArmAttachments
 
- + Sidearms
+ |+ SetValueForRifle
  
- + button1_Click
+ |+ SetValueForRifle2
  
- + automaticToolStripMenuItem_Click
+ |+ sideArmAttachments
  
- + revolversToolStripMenuItem_Click
+ |+ button1_Click
+
+
+
+|+ sideArmMods
+
+ |+ SetValueForRifle
+ 
+ |+ SetValueForRifle2
+ 
+ |+ SetValueForRifle3
+ 
+ |+ SetValueForRifle4
+ 
+ |+ sideArmMods
+ 
+ |+ button1_Click
+
+
+
+|+ Sidearms
+
+ |+ Sidearms
+ 
+ |+ button1_Click
+ 
+ |+ automaticToolStripMenuItem_Click
+ 
+ |+ revolversToolStripMenuItem_Click
 
 
 
