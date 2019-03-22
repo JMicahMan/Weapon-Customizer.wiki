@@ -226,535 +226,1161 @@ System Architecture
 
 
 Class: AssualtRifles
+
+
     Name: SetValueForRifle
+
         Description: Holds the string for the text that appears in comboBox1
+
         Type: string
+
         Range of Acceptable Values: string values
+
+
     Name: index
+
         Description: index for comboBox1
+
         Type: int
+
         Range of Acceptable Values: int values
+
+
     Name: comboBox1
+
         Description: Holds the strings that represent all the items in this catagory
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: button1
+
         Description: Brings up the Form2 Form
+
         Type: N/A
+
         Range of Acceptable Values: N/A
         
 
+
+
 Class: Automatics
+
     Name: SetValueForRifle
+
         Description: Holds the string for the text that appears in comboBox1
+
         Type: string
+
         Range of Acceptable Values: string values
+
+
     Name: index
+
         Description: index for comboBox1
+
         Type: int
+
         Range of Acceptable Values: int values
+
+
     Name: comboBox1
+
         Description: Holds the strings that represent all the items in this catagory
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: button1
+
         Description: Brings up the sideArmMods Form
+
         Type: N/A
+
         Range of Acceptable Values: N/A
+
+
 
 
 Class: BattleRifles
+
+
     Name: SetValueForRifle
+
         Description: Holds the string for the text that appears in comboBox1
+
         Type: string
+
         Range of Acceptable Values: string values
+
+
     Name: index
+
         Description: index for comboBox1
+
         Type: int
+
         Range of Acceptable Values: int values
+
+
     Name: comboBox1
+
         Description: Holds the strings that represent all the items in this catagory
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: button1
+
         Description: Brings up the Form2 Form
+
         Type: N/A
+
         Range of Acceptable Values: N/A
+
+
 
 
 Class: Revolvers
+
     Name: SetValueForRifle
+
         Description: Holds the string for the text that appears in comboBox1
+
         Type: string
+
         Range of Acceptable Values: string values
+
+
     Name: index
+
         Description: index for comboBox1
         Type: int
+
         Range of Acceptable Values: int values
+
+
     Name: comboBox1
+
         Description: Holds the strings that represent all the items in this catagory
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: button1
+
         Description: Brings up the sideArmMods Form
+
         Type: N/A
+
         Range of Acceptable Values: N/A
+
+
 
 
 Class: LMGs
+
     Name: SetValueForRifle
+
         Description: Holds the string for the text that appears in comboBox1
+
         Type: string
+
         Range of Acceptable Values: string values
+
+
     Name: index
+
         Description: index for comboBox1
+
         Type: int
+
         Range of Acceptable Values: int values
+
+
     Name: comboBox1
+
         Description: Holds the strings that represent all the items in this catagory
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: button1
+
         Description: Brings up the Form2 Form
+
         Type: N/A
+
         Range of Acceptable Values: N/A
+
+
 
 
 Class: Shotguns
+
+
     Name: SetValueForRifle
+
         Description: Holds the string for the text that appears in comboBox1
+
         Type: string
+
         Range of Acceptable Values: string values
+
+
     Name: index
+
         Description: index for comboBox1
+
         Type: int
+
         Range of Acceptable Values: int values
+
+
     Name: comboBox1
+
         Description: Holds the strings that represent all the items in this catagory
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: button1
+
         Description: Brings up the Form2 Form
+
         Type: N/A
+
         Range of Acceptable Values: N/A
+
+
 
 
 Class: SMGs
+
     Name: SetValueForRifle
+
         Description: Holds the string for the text that appears in comboBox1
+
         Type: string
+
         Range of Acceptable Values: string values
+
+
     Name: index
+
         Description: index for comboBox1
+
         Type: int
+
         Range of Acceptable Values: int values
+
+
     Name: comboBox1
+
         Description: Holds the strings that represent all the items in this catagory
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: button1
+
         Description: Brings up the Form2 Form
+
         Type: N/A
+
         Range of Acceptable Values: N/A
+
+
 
 
 Class: SniperRifles
+
+
     Name: SetValueForRifle
+
         Description: Holds the string for the text that appears in comboBox1
+
         Type: string
+
         Range of Acceptable Values: string values
+
+
     Name: index
+
         Description: index for comboBox1
+
         Type: int
+
         Range of Acceptable Values: int values
+
+
     Name: comboBox1
+
         Description: Holds the strings that represent all the items in this catagory
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: button1
+
         Description: Brings up the Form2 Form
+
         Type: N/A
+
         Range of Acceptable Values: N/A
+
+
 
 
 Class: BaseWeapon
+
+
     Name: button1
+
         Description: Brings up the ContextMenuStrip
+
         Type: N/A
+
         Range of Acceptable Values: N/A
+
+
     Name: ContextMenuStrip
+
         Description: Holds the buttons that brings up all the main weapon Forms
+
         Type: N/A
-        Range of Acceptable Values: string values    
+
+        Range of Acceptable Values: string values 
+
+   
     Name: assualtRiflesToolStripMenuItem
+
         Description: Brings up the AssualtRifles Form
+
         Type: N/A
+
         Range of Acceptable Values: N/A
+
+
     Name: battleRiflesToolStripMenuItem
+
         Description: Brings up the BattleRifles Form
+
         Type: N/A
+
         Range of Acceptable Values: N/A
+
+
     Name: sMGsToolStripMenuItem
+
         Description: Brings up the SMGs Form
+
         Type: N/A
+
         Range of Acceptable Values: N/A
+
+
     Name: lMGsGPMGsToolStripMenuItem
+
         Description: Brings up the LMGs Form
+
         Type: N/A
+
         Range of Acceptable Values: N/A
+
+
     Name: shotgunsToolStripMenuItem
+
         Description: Brings up the Shotguns Form
+
         Type: N/A
+
         Range of Acceptable Values: N/A
+
+
     Name: sniperRiflesToolStripMenuItem
+
         Description: Brings up the SniperRifles Form
+
         Type: N/A
+
         Range of Acceptable Values: N/A
+
+
     Name: Continue
+
         Description: Brings up the Form2 Form
+
         Type: N/A
+
         Range of Acceptable Values: N/A
+
+
     Name: Load
+
         Description: Brings up the Form6 Form
+
         Type: N/A
+
         Range of Acceptable Values: N/A
+
+
 
 
 
 Class: Form2
+
+
     Name: SetValueForRifle
+
         Description: Holds the string for the text that appears in comboBox1
+
         Type: string
+
         Range of Acceptable Values: string values
+
+
     Name: SetValueForRifle2
+
         Description: Holds the string for the text that appears in comboBox2
+
         Type: string
+
         Range of Acceptable Values: string values
+
+
     Name: SetValueForRifle3
+
         Description: Holds the string for the text that appears in comboBox3
+
         Type: string
+
         Range of Acceptable Values: string values
+
+
     Name: SetValueForRifle4
+
         Description: Holds the string for the text that appears in comboBox4
+
         Type: string
+
         Range of Acceptable Values: string values
+
+
     Name: SetValueForRifle5
+
         Description: Holds the string for the text that appears in comboBox5
+
         Type: string
+
         Range of Acceptable Values: string values
+
+
     Name: index
+
         Description: index for comboBox1
+
         Type: int
+
         Range of Acceptable Values: int values
+
+
     Name: index2
+
         Description: index for comboBox2
+
         Type: int
+
         Range of Acceptable Values: int values
+
+
     Name: index3
+
         Description: index for comboBox3
+
         Type: int
+
         Range of Acceptable Values: int values
+
+
     Name: index4
+
         Description: index for comboBox4
+
         Type: int
+
         Range of Acceptable Values: int values
+
+
     Name: index5
+
         Description: index for comboBox5
+
         Type: int
+
         Range of Acceptable Values: int values
+
+
     Name: comboBox1
+
         Description: Holds the strings that represent all the items in this catagory
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: comboBox2
+
         Description: Holds the strings that represent all the items in this catagory
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: comboBox3
+
         Description: Holds the strings that represent all the items in this catagory
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: comboBox4
+
         Description: Holds the strings that represent all the items in this catagory
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: comboBox5
+
         Description: Holds the strings that represent all the items in this catagory
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: Continue
+
         Description: Brings up the Form4 Form
+
         Type: N/A
+
         Range of Acceptable Values: N/A
+
+
 
 
 Class: Form4
+
+
     Name: SetValueForRifle
+
         Description: Holds the string for the text that appears in comboBox1
+
         Type: string
+
         Range of Acceptable Values: string values
+
+
     Name: SetValueForRifle2
+
         Description: Holds the string for the text that appears in comboBox2
+
         Type: string
+
         Range of Acceptable Values: string values
+
+
     Name: SetValueForRifle3
+
         Description: Holds the string for the text that appears in comboBox3
+
         Type: string
+
         Range of Acceptable Values: string values
+
+
     Name: SetValueForRifle4
+
         Description: Holds the string for the text that appears in comboBox4
+
         Type: string
+
         Range of Acceptable Values: string values
+
+
     Name: index
+
         Description: index for comboBox1
+
         Type: int
+
         Range of Acceptable Values: int values
+
+
     Name: index2
+
         Description: index for comboBox2
+
         Type: int
+
         Range of Acceptable Values: int values
+
+
     Name: index3
+
         Description: index for comboBox3
+
         Type: int
+
         Range of Acceptable Values: int values
+
+
     Name: index4
+
         Description: index for comboBox4
+
         Type: int
+
         Range of Acceptable Values: int values
+
+
     Name: comboBox1
+
         Description: Holds the strings that represent all the items in this catagory
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: comboBox2
+
         Description: Holds the strings that represent all the items in this catagory
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: comboBox3
+
         Description: Holds the strings that represent all the items in this catagory
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: comboBox4
+
         Description: Holds the strings that represent all the items in this catagory
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: Continue
+
         Description: Brings up the Sidearms Form
+
         Type: N/A
+
         Range of Acceptable Values: N/A    
 
 
+
+
 Class: Sidearms
+
+
     Name: button1
+
         Description: Brings up the ContextMenuStrip
+
         Type: N/A
+
         Range of Acceptable Values: N/A
+
+
     Name: ContextMenuStrip
+
         Description: Holds the buttons that brings up all the sidearms Forms
+
         Type: N/A
+
         Range of Acceptable Values: string values    
+
+
     Name: automaticToolStripMenuItem
+
         Description: Brings up the Automatics Form
+
         Type: N/A
+
         Range of Acceptable Values: N/A
+
+
     Name: revolversToolStripMenuItem
+
         Description: Brings up the Revolvers Form
+
         Type: N/A
+
         Range of Acceptable Values: N/A
 
 
+
+
 Class: sideArmMods
+
+
     Name: SetValueForRifle
+
         Description: Holds the string for the text that appears in comboBox1
+
         Type: string
+
         Range of Acceptable Values: string values
+
+
     Name: SetValueForRifle2
+
         Description: Holds the string for the text that appears in comboBox2
+
         Type: string
+
         Range of Acceptable Values: string values
+
+
     Name: SetValueForRifle3
+
         Description: Holds the string for the text that appears in comboBox3
+
         Type: string
+
         Range of Acceptable Values: string values
+
+
     Name: SetValueForRifle4
+
         Description: Holds the string for the text that appears in comboBox4
+
         Type: string
+
         Range of Acceptable Values: string values
+
+
     Name: index
+
         Description: index for comboBox1
+
         Type: int
-        Range of Acceptable Values: int values
-    Name: index2
-        Description: index for comboBox2
-        Type: int
-        Range of Acceptable Values: int values
-    Name: index3
-        Description: index for comboBox3
-        Type: int
-        Range of Acceptable Values: int values
-    Name: index4
-        Description: index for comboBox4
-        Type: int
+
         Range of Acceptable Values: int values
 
+
+    Name: index2
+
+        Description: index for comboBox2
+
+        Type: int
+
+        Range of Acceptable Values: int values
+
+
+    Name: index3
+
+        Description: index for comboBox3
+
+        Type: int
+
+        Range of Acceptable Values: int values
+
+
+    Name: index4
+
+        Description: index for comboBox4
+
+        Type: int
+
+        Range of Acceptable Values: int values
+
+
     Name: comboBox1
+
         Description: Holds the strings that represent all the items in this catagory
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: comboBox2
+
         Description: Holds the strings that represent all the items in this catagory
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: comboBox3
+
         Description: Holds the strings that represent all the items in this catagory
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: comboBox4
+
         Description: Holds the strings that represent all the items in this catagory
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: button1
+
         Description: Brings up the sideArmAttachments Form
+
         Type: N/A
+
         Range of Acceptable Values: N/A
+
+
 
 
 Class: sideArmMods
+
+
     Name: SetValueForRifle
+
         Description: Holds the string for the text that appears in comboBox1
+
         Type: string
+
         Range of Acceptable Values: string values
+
+
     Name: SetValueForRifle2
+
         Description: Holds the string for the text that appears in comboBox2
+
         Type: string
+
         Range of Acceptable Values: string values
+
+
     Name: index
+
         Description: index for comboBox1
+
         Type: int
+
         Range of Acceptable Values: int values
+
+
     Name: index2
+
         Description: index for comboBox2
+
         Type: int
+
         Range of Acceptable Values: int values
+
+
     Name: comboBox1
+
         Description: Holds the strings that represent all the items in this catagory
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: comboBox2
+
         Description: Holds the strings that represent all the items in this catagory
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: button1
+
         Description: Brings up the Form5 Form
+
         Type: N/A
+
         Range of Acceptable Values: N/A
+
 
 
 Class: Form5
+
+
     Name: label1
+
         Description: holds the text that will be the text from the AssualtRifles.SetValueForRifle Form
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: label11
+
         Description: holds the text that will be the text from the BattleRifles.SetValueForRifle Form
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: label12
+
         Description: holds the text that will be the text from the SMGs.SetValueForRifle Form
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: label13
+
         Description: holds the text that will be the text from the LMGs.SetValueForRifle Form
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: label14
+
         Description: holds the text that will be the text from the Shotguns.SetValueForRifle Form
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: label15
+
         Description: holds the text that will be the text from the SniperRifles.SetValueForRifle Form
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: label2
+
         Description: holds the text that will be the text from the Form2.SetValueForRifle Form
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: label3
+
         Description: holds the text that will be the text from the Form2.SetValueForRifle2 Form
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: label4
+
         Description: holds the text that will be the text from the Form2.SetValueForRifle3 Form
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: label5
+
         Description: holds the text that will be the text from the Form2.SetValueForRifle4 Form
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: label6
+
         Description: holds the text that will be the text from the Form2.SetValueForRifle5 Form
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: label7
+
         Description: holds the text that will be the text from the Form4.SetValueForRifle Form
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: label8
+
         Description: holds the text that will be the text from the Form4.SetValueForRifle2 Form
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: label9
+
         Description: holds the text that will be the text from the Form4.SetValueForRifle3 Form
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: label10
+
         Description: holds the text that will be the text from the Form4.SetValueForRifle4 Form
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: label17
+
         Description: holds the text that will be the text from the Automatics.SetValueForRifle Form
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: label18
+
         Description: holds the text that will be the text from the Revolvers.SetValueForRifle Form
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: label19
+
         Description: holds the text that will be the text from the sideArmMods.SetValueForRifle Form
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: label20
+
         Description: holds the text that will be the text from the sideArmMods.SetValueForRifle2 Form
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: label21
+
         Description: holds the text that will be the text from the sideArmMods.SetValueForRifle3 Form
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: label22
+
         Description: holds the text that will be the text from the sideArmMods.SetValueForRifle4 Form
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: label23
+
         Description: holds the text that will be the text from the sideArmAttachments.SetValueForRifle Form
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: label24
+
         Description: holds the text that will be the text from the sideArmAttachments.SetValueForRifle2 Form
+
         Type: N/A
+
         Range of Acceptable Values: string values
+
+
     Name: UserData
+
         Description: holds the data for the .json file that will be saved
+
         Type: string
+
         Range of Acceptable Values: string Values
+
+
     Name: Save
+
         Description: Saves the customly made weapon as a json, overwrites last saved custom weapon json, can only save 1 custom weapon json at a time
+
         Type: N/A
+
         Range of Acceptable Values: N/A
 
 
+
+
 Class: Form6
+
     Name: SavedGun
+
         Description: Writes the saved custom weapon .json to the text box;
+
 
 
 ##III. Implementation Documentation
