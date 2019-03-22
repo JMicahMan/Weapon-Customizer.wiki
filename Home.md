@@ -1384,6 +1384,9 @@ Class: Form6
 
 
 ##III. Implementation Documentation
+
+```C#
+
 using System;
 using System.Windows.Forms;
  
@@ -1428,6 +1431,10 @@ namespace CustWeaps
        
     }
 }
+
+```
+
+
 namespace CustWeaps { partial class AssualtRifles { ///
 /// Required designer variable. ///public System.ComponentModel.IContainer components = null;
     /// <summary>
@@ -1530,6 +1537,8 @@ namespace CustWeaps { partial class AssualtRifles { ///
     public System.Windows.Forms.Button button1;
 }
  
+```
+
 using System;
 using System.Windows.Forms;
  
@@ -1573,6 +1582,7 @@ namespace CustWeaps
     }
 }
  
+```
  
 namespace CustWeaps { partial class BattleRifles { ///
 /// Required designer variable. ///private System.ComponentModel.IContainer components = null;
@@ -1690,6 +1700,8 @@ namespace CustWeaps { partial class BattleRifles { ///
 }
 }
  
+```
+
 using System;
 using System.Windows.Forms;
  
@@ -1732,6 +1744,8 @@ namespace CustWeaps
  
     }
 }
+
+```
  
 namespace CustWeaps { partial class LMGs { ///
 /// Required designer variable. ///private System.ComponentModel.IContainer components = null;
@@ -1837,6 +1851,8 @@ namespace CustWeaps { partial class LMGs { ///
 }
 }
  
+```
+
 using System;
 using System.Windows.Forms;
  
@@ -1880,6 +1896,8 @@ namespace CustWeaps
     }
 }
  
+```
+
 namespace CustWeaps { partial class Shotguns { ///
 /// Required designer variable. ///private System.ComponentModel.IContainer components = null;
     /// <summary>
@@ -1966,6 +1984,8 @@ namespace CustWeaps { partial class Shotguns { ///
     private System.Windows.Forms.Button button1;
 }
 }
+
+```
  
 using System;
 using System.Windows.Forms;
@@ -2009,6 +2029,8 @@ namespace CustWeaps
  
     }
 }
+
+```
  
 namespace CustWeaps { partial class SniperRifles { ///
 /// Required designer variable. ///private System.ComponentModel.IContainer components = null;
@@ -2144,6 +2166,8 @@ namespace CustWeaps { partial class SniperRifles { ///
 }
 }
  
+```
+
 using System;
 using System.Windows.Forms;
  
@@ -2185,7 +2209,8 @@ namespace CustWeaps
     }
 }
  
- 
+ ```
+
 namespace CustWeaps { partial class Automatics { ///
 /// Required designer variable. ///private System.ComponentModel.IContainer components = null;
     /// <summary>
@@ -2319,6 +2344,7 @@ namespace CustWeaps { partial class Automatics { ///
 }
 }
  
+```
  
 using System;
 using System.Windows.Forms;
@@ -2362,7 +2388,8 @@ namespace CustWeaps
         }
     }
 }
- 
+
+``` 
  
 namespace CustWeaps { partial class Revolvers { ///
 /// Required designer variable. ///private System.ComponentModel.IContainer components = null;
@@ -2469,6 +2496,8 @@ namespace CustWeaps { partial class Revolvers { ///
 }
 }
  
+```
+
 using System;
 using System.Drawing;
 using System.Windows.Forms;
@@ -2550,7 +2579,7 @@ namespace CustWeaps
     }
 }
  
- 
+``` 
  
 namespace CustWeaps { partial class BaseWeapon { ///
 /// Required designer variable. ///private System.ComponentModel.IContainer components = null;
@@ -2691,6 +2720,8 @@ namespace CustWeaps { partial class BaseWeapon { ///
 }
 }
  
+```
+
 using System;
 using System.Windows.Forms;
  
@@ -2799,7 +2830,7 @@ namespace CustWeaps
     }
 }
  
- 
+```
  
 namespace CustWeaps { partial class Form2 { ///
 /// Required designer variable. ///private System.ComponentModel.IContainer components = null;
@@ -3031,6 +3062,8 @@ namespace CustWeaps { partial class Form2 { ///
 }
 }
  
+```
+
 using System;
 using System.Drawing;
 using System.Windows.Forms;
@@ -3066,7 +3099,8 @@ namespace CustWeaps
     }
 }
  
- 
+```
+
 namespace CustWeaps { partial class Form3 { ///
 /// Required designer variable. ///private System.ComponentModel.IContainer components = null;
     /// <summary>
@@ -3153,7 +3187,7 @@ namespace CustWeaps { partial class Form3 { ///
 }
 }
  
- 
+```
  
 using System;
 using System.Windows.Forms;
@@ -3246,7 +3280,7 @@ namespace CustWeaps
     }
 }
  
- 
+```
  
 namespace CustWeaps { partial class Form4 { ///
 /// Required designer variable. ///private System.ComponentModel.IContainer components = null;
@@ -3454,7 +3488,7 @@ namespace CustWeaps { partial class Form4 { ///
 }
 }
  
- 
+``` 
  
 using System;
 using System.Collections.Generic;
@@ -3774,7 +3808,7 @@ namespace CustWeaps
  
 }
  
- 
+``` 
  
 namespace CustWeaps { partial class Form5 { ///
 /// Required designer variable. ///private System.ComponentModel.IContainer components = null;
@@ -4119,7 +4153,8 @@ namespace CustWeaps { partial class Form5 { ///
 }
 }
  
- 
+``` 
+
 using System;
 using System.IO;
 using System.Windows.Forms;
@@ -4306,7 +4341,7 @@ namespace CustWeaps
     }
 }
  
- 
+``` 
  
 namespace CustWeaps { partial class Form6 { ///
 /// Required designer variable. ///private System.ComponentModel.IContainer components = null;
@@ -4374,7 +4409,8 @@ namespace CustWeaps { partial class Form6 { ///
 }
 }
  
- 
+``` 
+
 using System;
 using System.Windows.Forms;
  
@@ -4464,9 +4500,12 @@ namespace CustWeaps
     }
 }
  
+``` 
  
- 
-using System; using System.Drawing; using System.Windows.Forms;
+using System; 
+using System.Drawing;
+using System.Windows.Forms;
+
 namespace CustWeaps { public partial class Sidearms : Form { public Sidearms() { InitializeComponent(); }
     private void button1_Click(object sender, EventArgs e)
     {
@@ -4489,6 +4528,7 @@ namespace CustWeaps { public partial class Sidearms : Form { public Sidearms() {
 }
 }
  
+```
  
 namespace CustWeaps
 {
@@ -4582,6 +4622,7 @@ namespace CustWeaps
     }
 }
  
+```
  
 using System; using System.Windows.Forms;
 namespace CustWeaps {
@@ -4637,6 +4678,8 @@ public partial class sideArmAttachments : Form
 }
 }
  
+```
+
 namespace CustWeaps
 {
     partial class sideArmAttachments
