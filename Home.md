@@ -1436,12 +1436,17 @@ namespace CustWeaps
 
 using System;
 
-namespace CustWeaps { partial class AssualtRifles { ///
-/// Required designer variable. ///public System.ComponentModel.IContainer components = null;
+namespace CustWeaps 
+{ 
+partial class AssualtRifles
+ {  ///
+    /// Required designer variable.
+    public System.ComponentModel.IContainer components = null;
     /// <summary>
     /// Clean up any resources being used.
     /// </summary>
     /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+
     protected override void Dispose(bool disposing)
     {
         if (disposing && (components != null))
@@ -1587,12 +1592,17 @@ namespace CustWeaps
  
 using System;
 
-namespace CustWeaps { partial class BattleRifles { ///
-/// Required designer variable. ///private System.ComponentModel.IContainer components = null;
+namespace CustWeaps 
+{ 
+  partial class BattleRifles 
+   {
+     /// Required designer variable.
+         private System.ComponentModel.IContainer components = null;
     /// <summary>
     /// Clean up any resources being used.
     /// </summary>
     /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+
     protected override void Dispose(bool disposing)
     {
         if (disposing && (components != null))
@@ -1750,12 +1760,16 @@ namespace CustWeaps
 
 ```
  
-namespace CustWeaps { partial class LMGs { ///
-/// Required designer variable. ///private System.ComponentModel.IContainer components = null;
+namespace CustWeaps
+ { partial class LMGs
+ { 
+/// Required designer variable.
+     private System.ComponentModel.IContainer components = null;
     /// <summary>
     /// Clean up any resources being used.
     /// </summary>
     /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+
     protected override void Dispose(bool disposing)
     {
         if (disposing && (components != null))
