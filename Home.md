@@ -1434,6 +1434,7 @@ namespace CustWeaps
 
 ```
 
+using System;
 
 namespace CustWeaps { partial class AssualtRifles { ///
 /// Required designer variable. ///public System.ComponentModel.IContainer components = null;
@@ -1584,6 +1585,8 @@ namespace CustWeaps
  
 ```
  
+using System;
+
 namespace CustWeaps { partial class BattleRifles { ///
 /// Required designer variable. ///private System.ComponentModel.IContainer components = null;
     /// <summary>
