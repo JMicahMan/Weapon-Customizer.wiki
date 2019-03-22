@@ -18,90 +18,191 @@
 
 1. System Architecture
     -+ AssualtRifles : Form
+
         -+ SetValueForRifle
+
         -+ AssualtRifles
+
         -+ button1_Click
+
+
     -+ BattleRifle : Form
+
         -+ SetValueForRifle
+
         -+ BattleRifle
+
         -+ button1_Click
+
+
     -+ SMGs : Form
+
         -+ SetValueForRifle
+
         -+ SMGs
+
         -+ button1_Click
+
+
     -+ LMGs : Form
+
         -+ SetValueForRifle
+
         -+ LMGs
+
         -+ button1_Click
+
+
     -+ Shotguns : Form
+
         -+ SetValueForRifle
+
         -+ Shotguns
+
         -+ button1_Click
+
+
     -+ SniperRifles : Form
+
         -+ SetValueForRifle
+
         -+ SniperRifles
+
         -+ button1_Click
+
+
     -+ Automatics : Form
+
         -+ SetValueForRifle
+
         -+ Automatics
+
         -+ button1_Click
+
+
     -+ Revolver : Form
+
         -+ SetValueForRifle
+
         -+ Revolver
+
         -+ button1_Click
+
+
     -+ BaseWeapon : Form
+
         -+ BaseWeapon
+
         -+ weaponChoice_Click
+
         -+ Load_Click
+
         -+ comboBox1_SelectedIndexChanged
+
         -+ assualtRiflesToolStripMenuItem_Click
+
         -+ battleRiflesToolStripMenuItem_Click
+
         -+ sMGsToolStripMenuItem_Click
+
         -+ lMGsGPMGsToolStripMenuItem_Click
+
         -+ shotgunsToolStripMenuItem_Click
+
         -+ sniperRiflesToolStripMenuItem_Click
+
+
     -+ Form2 : Form
+
         -+ SetValueForRifle
+
         -+ SetValueForRifle2
+
         -+ SetValueForRifle3
+
         -+ SetValueForRifle4
+
         -+ SetValueForRifle5
+
         -+ Form2
+
         -+ Continue_Click
+
+
     -+ Form3 : Form
+
         -+ Form3
+
         -+ button1_Click
+
         -+ automaticToolStripMenuItem_Click
+
         -+ revolversToolStripMenuItem_Click
+
+
     -+ Form4 : Form
+
         -+ SetValueForRifle
+
         -+ SetValueForRifle2
+
         -+ SetValueForRifle3
+
         -+ SetValueForRifle4
+
         -+ Form4
+
         -+ Continue_Click
+
+
     -+ Form5 : Form
+
         -+ Form5
+
         -+ Finish_Click
+
         -+ Save_Click
+
         -+ UserData
+
+
     -+ sideArmAttachments : Form
+
         -+ SetValueForRifle
+
         -+ SetValueForRifle2
+
         -+ sideArmAttachments
+
         -+ button1_Click
+
+
     -+ sideArmMods : Form
+
         -+ SetValueForRifle
+
         -+ SetValueForRifle2
+
         -+ SetValueForRifle3
+
         -+ SetValueForRifle4
+
         -+ sideArmMods
+
         -+ button1_Click
+
+
     -+ Sidearms : Form
+
         -+ Sidearms
+
         -+ button1_Click
+
         -+ automaticToolStripMenuItem_Click
+
         -+ revolversToolStripMenuItem_Click
+
+
 
 ##III. Implementation Documentation
 
